@@ -1,0 +1,15 @@
+{
+  "name": "node-js-with-express",
+  "version": "1.0.0",
+  "description": "learning node js with express",
+  "main": "app.js",
+  "scripts": {
+    "start": "nodemon server.js"
+  },
+  "author": "Boushra AlMohammad",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0",
+    "morgan": "^1.10.1"
+  }
+}
