@@ -1,1 +1,50 @@
-[{"id":1,"name":"Boushra MHD","releaseYear":1999,"duration":90},{"id":2,"name":"Ahmed AHD","releaseYear":1998,"duration":45},{"id":3,"name":"Karma MHD","releaseYear":2025,"duration":40},{"id":4,"name":"Tulip MHD","releaseYear":2021,"duration":670},{"id":5,"name":"Asar AHMD","releaseYear":2025,"duration":60},{"id":5,"name":"Sunflower MHD","releaseYear":2001,"duration":60},{"id":7,"name":"Daisy MHD","releaseYear":2002,"duration":70},{"id":8,"name":"OTHER MOVIES","releaseYear":2000,"duration":120}]
+[
+    {
+        "id": 1,
+        "name": "Boushra MHD",
+        "releaseYear": 1999,
+        "duration": 90
+    },
+    {
+        "id": 2,
+        "name": "Ahmed AHD",
+        "releaseYear": 1998,
+        "duration": 45
+    },
+    {
+        "id": 3,
+        "name": "Karma MHD",
+        "releaseYear": 2025,
+        "duration": 40
+    },
+    {
+        "id": 4,
+        "name": "Tulip MHD",
+        "releaseYear": 2021,
+        "duration": 670
+    },
+    {
+        "id": 5,
+        "name": "Asar AHMD",
+        "releaseYear": 2025,
+        "duration": 60
+    },
+    {
+        "id": 5,
+        "name": "Sunflower MHD",
+        "releaseYear": 2001,
+        "duration": 60
+    },
+    {
+        "id": 7,
+        "name": "Daisy MHD",
+        "releaseYear": 2002,
+        "duration": 70
+    },
+    {
+        "id": 8,
+        "name": "OTHER MOVIES",
+        "releaseYear": 2000,
+        "duration": 120
+    }
+]

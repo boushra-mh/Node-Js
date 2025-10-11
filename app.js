@@ -2,6 +2,7 @@
 const { fail } = require("assert");
 const { count } = require("console");
 const express = require('express');
+
 const morgan = require('morgan');
 const movieRouter= require('./routes/movieRoutes');
 
@@ -11,7 +12,7 @@ const { json } = require("stream/consumers");
 const router = require("./routes/movieRoutes");
 app.use(express.json());
 app.use(morgan('dev'));
-
+app.use(express.static('./public'))
 
 //SECTION -  CREATE MIDDLEWARE
 app.use((req,res,next)=>{
